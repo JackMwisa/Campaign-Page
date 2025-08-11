@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Involved - Museveni 2026</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="poster-ykm-Copy.jpg">
+</head>
+<body>
+
+<header id="site-header">
+      <div class="container">
+        <nav aria-label="Primary">
+          <a href="index.html" class="logo">
+            <img
+              src="https://images.seeklogo.com/logo-png/54/1/national-resistance-movement-nrm-logo-png_seeklogo-547757.png"
+              alt="NRM Logo"
+              width="50"
+              height="50"
+              decoding="async"
+            />
+            <span class="logo-text">Museveni <span>2026</span></span>
+          </a>
+
+          <!-- Mobile toggle button -->
+          <button
+            class="hamburger"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="primary-menu"
+          >
+            <span class="hamburger-bar" aria-hidden="true"></span>
+            <span class="hamburger-bar" aria-hidden="true"></span>
+            <span class="hamburger-bar" aria-hidden="true"></span>
+          </button>
+
+          <!-- Primary menu -->
+          <ul
+            id="primary-menu"
+            class="nav-links"
+            role="menu"
+            aria-hidden="true"
+          >
+            <li>
+              <a role="menuitem" href="index.html" aria-current="page">Home</a>
+            </li>
+            <li><a role="menuitem" href="about.html">About</a></li>
+            <li><a role="menuitem" href="vision.html">Vision</a></li>
+            <li><a role="menuitem" href="pdm.html">PDM</a></li>
+            <li><a role="menuitem" href="updates.html">Updates</a></li>
+            <li><a role="menuitem" href="involved.html">Get Involved</a></li>
+          </ul>
+
+          <!-- Dim background when menu opens -->
+          <div class="nav-overlay" hidden></div>
+        </nav>
+      </div>
+    </header>
+
+<section class="involved" id="involved">
+        <div class="container">
+            <h2 class="section-title">Get Involved</h2>
+            <div class="involved-content">
+                <div class="involved-form">
+                    <h3>Join the Movement</h3>
+                    <form id="volunteerForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="district">District</label>
+                            <select id="district" name="district" required>
+                                <option value="">Select District</option>
+                                <option value="Kampala">Kampala</option>
+                                <option value="Wakiso">Wakiso</option>
+                                <option value="Mbarara">Mbarara</option>
+                                <option value="Gulu">Gulu</option>
+                                <option value="Mbale">Mbale</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="interest">How would you like to help?</label>
+                            <select id="interest" name="interest" required>
+                                <option value="">Select Option</option>
+                                <option value="volunteer">Volunteer</option>
+                                <option value="donate">Donate</option>
+                                <option value="both">Both</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message (Optional)</label>
+                            <textarea id="message" name="message"></textarea>
+                        </div>
+                        <button type="submit" class="btn">Submit</button>
+                    </form>
+                </div>
+                <div class="involved-info">
+                    <h3>Contact Information</h3>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div class="info-text">
+                            <h4>Campaign Headquarters</h4>
+                            <p>Plot 10, Kyadondo Road, Nakasero, Kampala</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div class="info-text">
+                            <h4>Phone</h4>
+                            <p>+256 700 123456</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-globe"></i>
+                        <div class="info-text">
+                            <h4>Website</h4>
+                            <p>www.museveni2026.ug</p>
+                            <p><a href="https://www.nrm.ug" target="_blank">www.nrm.ug</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div class="info-text">
+                            <h4>Email</h4>
+                            <p>info@museveni2026.ug</p>
+                        </div>
+                    </div>
+                    <div class="container">
+            <p>&copy; 2025 Parish Development Model | President Yoweri Museveni</p>
+        </div>
+                </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+<footer>
+    <div class="footer-bottom">
+        <p>&copy; 2025 Museveni 2026 Campaign</p>
+    </div>
+</footer>
+
+
+  <script src="main.js" defer></script>
+
+</body>
+</html>
